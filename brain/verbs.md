@@ -6,8 +6,8 @@ The 55 N5 verbs from `notes/reference/n5-verb-list.xlsx`, in three tiers.
 - **Taught** — the verb appears in a class note, but she has not built a sentence with it
 - **Untouched** — neither
 
-Counts as of 19 November 2026: 17 practised, 18 taught, 20 untouched.
-The October and November classes added no verbs from this list.
+Counts as of 14 December 2026: 17 practised, 19 taught, 19 untouched.
+The 9 December class taught oriru, the first verb this list has gained since September.
 
 ## Practised
 
@@ -17,7 +17,7 @@ au, benkyou suru, hajimeru, hanasu, iku, iu, kaeru, kaku, kau, kiku, kuru, miru,
 
 These are the cheapest wins. The grammar is already there; only the verb is new.
 
-aruku, deru, hairu, hashiru, kasu, matsu, motsu, neru, okiru, oyogu, ryouri suru, souji suru, sumu, suwaru, tatsu, toru, tsukau, yasumu
+aruku, deru, hairu, hashiru, kasu, matsu, motsu, neru, okiru, oriru, oyogu, ryouri suru, souji suru, sumu, suwaru, tatsu, toru, tsukau, yasumu
 
 ## Untouched
 
@@ -35,7 +35,6 @@ aruku, deru, hairu, hashiru, kasu, matsu, motsu, neru, okiru, oyogu, ryouri suru
 | oku | to put |
 | okuru | to send |
 | omou | to think |
-| oriru | to get off |
 | owaru | to finish |
 | shimeru | to close |
 | shiru | to know |

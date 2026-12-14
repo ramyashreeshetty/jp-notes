@@ -1,10 +1,10 @@
 # Status
 
-_Last updated: 2026-11-19 after ingesting the 7 October and 18 November classes_
+_Last updated: 2026-12-14 after ingesting the 3 and 9 December classes_
 
 ## Where I'm at
 
-**Classes:** 27, 2 December 2025 to 18 November 2026. Two breaks in that span,
+**Classes:** 29, 2 December 2025 to 9 December 2026. Two breaks in that span,
 February to May and again through October and early November, so the thin
 stretch between the 23 September and 18 November notes is a gap in the classes
 rather than a gap in the record. Everything taught is on file.
@@ -16,11 +16,11 @@ says otherwise. Hiragana started on 26 September, separately from class.
 
 | | Have | Total | Note |
 |---|---|---|---|
-| Slide-deck vocabulary | 78 | 131 | met in a class note at least once |
+| Slide-deck vocabulary | 83 | 131 | met in a class note at least once |
 | N5 verbs, practised | 17 | 55 | a sentence of my own exists |
-| N5 verbs, taught | 18 | 55 | covered in class, no sentence of my own |
-| N5 verbs, untouched | 20 | 55 | neither |
-| Grammar patterns | 62 | — | 4 at L1, 7 at L2, destination ni at L3 |
+| N5 verbs, taught | 19 | 55 | covered in class, no sentence of my own |
+| N5 verbs, untouched | 19 | 55 | neither |
+| Grammar patterns | 69 | — | 4 at L1, 7 at L2, destination ni at L3 |
 
 ## Tested
 
@@ -39,18 +39,18 @@ object with o when what exists takes ga.
 
 ## Where the gaps are
 
-- **Verbs.** 18 verbs have been taught but never used in a sentence. These are
+- **Verbs.** 19 verbs have been taught but never used in a sentence. These are
   the cheapest thing to fix: the grammar is already there, only the verb is new.
   Seven came off this list: kuru, kaeru, nomu and kiku from the verb sheet, and
   kaku, yomu and hajimeru from the voice diary.
-- **Days of the month.** tsuitachi, futsuka, yokka, muika, nanoka, youka,
-  kokonoka and the rest are in the lesson 5 deck but have not come up in class.
-  Dates are already being used, so this is a small, self-contained gap.
+- **Days of the month.** tsuitachi, futsuka, yokka, muika, nanoka and youka
+  are in the lesson 5 deck but have not come up in class. kokonoka came off the
+  list on 9 December. Dates are already being used, so this gap is small.
 - **Months relative to now.** sengetsu, kongetsu, kyonen, kotoshi, rainen.
   raigetsu is now in a sentence of her own; the rest follow the same pattern.
 - **Transport.** Most of the transport deck is untouched: kuruma, fune,
   chikatetsu, shinkansen, takushii, jitensha, aruite.
-- **Everyday food.** pan, tamago, sakana, yasai, kudamono.
+- **Everyday food.** pan, sakana, yasai, kudamono. tamago arrived on 3 December.
 
 ## Against N5
 
@@ -59,14 +59,17 @@ through the exam. Against N5 itself, using the commonly cited estimates:
 
 | N5 asks for | Has |
 |---|---|
-| ~800 vocabulary | 277 |
+| ~800 vocabulary | 287 |
 | ~100 kanji | 0 readable |
 | 92 kana | 0 readable |
-| ~80-130 grammar points | 62 recorded, about 56 of them N5 |
+| ~80-130 grammar points | 69 recorded, about 63 of them N5 |
 
-Six of the 62 patterns are already N4: tame ni, nakute wa naranai, nakucha,
+Six of the 69 patterns are already N4: tame ni, nakute wa naranai, nakucha,
 nakutemo ii desu, temo ii desu, nazenara ... kara desu. Class is taught for
 conversation, so N4 grammar has arrived while some N5 foundations have not.
+
+The vocabulary figure counts distinct words recorded in `brain/`: 243 in
+`vocab.md` plus the 55 verbs, less the 11 that appear in both.
 
 **The て form arrived on 21 and 23 September**, the conjugation first and then
 what it does. It was the largest single gap on this page and it is now covered:
@@ -78,10 +81,16 @@ sits at L0 until a diary entry or a test moves it.
 **Position words arrived on 18 November**: ue, shita, naka, soto, mae, ushiro,
 aida, with imasu and arimasu behind them. That was the last of the large items.
 
-**N5 basics still never taught**, each checked against the class notes rather
-than assumed: ~たいです, ~ましょう, counters beyond -tsu and -ko, yori and no
-hou ga, and ~くなかった. Four of the five are small. Counters are the only one
-with real bulk to it.
+**Time telling and reasons arrived on 3 December**: nanji with the hour
+counter -ji, gozen and gogo, the irregular yoji, shichiji and kuji, the full
+frequency set from itsumo to mattaku, and two ways to give a reason, nazenara
+... kara desu and node. **9 December** brought places and the mono words, and
+she rebuilt the koe nikki aloud using te chaining and te imasu.
+
+**N5 basics still never taught in class**: ~ましょう, counters beyond -tsu, -ko
+and the new -ji, yori and no hou ga, and ~くなかった. ~たいです was taught on
+2 October, but conversationally rather than in a class, and nothing has been
+built with it since. Counters are the only one of these with real bulk.
 
 She cannot sit N5 today, and the reason is script rather than grammar: the paper
 is entirely in Japanese with no romaji anywhere. Kana is the cheapest item on the

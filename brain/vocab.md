@@ -18,7 +18,7 @@ been taught is still at L0 and should not be tested until it has.
 | jin | | L1 People and work | yes | L0 | |
 | nihonjin | | L1 People and work | yes | L0 | |
 | indojin | | L1 People and work | not yet | L0 | |
-| sensei | | L1 People and work | not yet | L0 | |
+| sensei | | L1 People and work | yes | L0 | |
 | kyoushi | | L1 People and work | not yet | L0 | |
 | gakusei | | L1 People and work | not yet | L0 | |
 | kaishain | | L1 People and work | yes | L0 | |
@@ -61,7 +61,7 @@ been taught is still at L0 and should not be tested until it has.
 | muika | | L5 Time | not yet | L0 | |
 | nanoka | | L5 Time | not yet | L0 | |
 | youka | | L5 Time | not yet | L0 | |
-| kokonoka | | L5 Time | not yet | L0 | |
+| kokonoka | | L5 Time | yes | L0 | |
 | tooka | | L5 Time | yes | L0 | |
 | juuyokka | | L5 Time | not yet | L0 | |
 | hatsuka | the 20th of the month, not nijuu nichi | L5 Time | yes | L2 | 2026-09-20 |
@@ -69,7 +69,7 @@ been taught is still at L0 and should not be tested until it has.
 | nichi | | L5 Time | yes | L0 | |
 | nan nichi | | L5 Time | yes | L0 | |
 | itsu | | L5 Time | yes | L0 | |
-| tanjoubi | | L5 Time | yes | L0 | |
+| tanjoubi | birthday | L5 Time | yes | L0 | |
 | taberu | | L6 Verbs | yes | L0 | |
 | nomu | | L6 Verbs | yes | L0 | |
 | suu | | L6 Verbs | not yet | L0 | |
@@ -85,9 +85,9 @@ been taught is still at L0 and should not be tested until it has.
 | gohan | | L6 Food and objects | yes | L0 | |
 | asagohan | | L6 Food and objects | yes | L0 | |
 | hirugohan | | L6 Food and objects | yes | L0 | |
-| yorugohan | | L6 Food and objects | not yet | L0 | |
+| yorugohan | | L6 Food and objects | yes | L0 | |
 | pan | | L6 Food and objects | not yet | L0 | |
-| tamago | | L6 Food and objects | not yet | L0 | |
+| tamago | | L6 Food and objects | yes | L0 | |
 | niku | | L6 Food and objects | yes | L0 | |
 | sakana | | L6 Food and objects | not yet | L0 | |
 | yasai | | L6 Food and objects | not yet | L0 | |
@@ -119,7 +119,7 @@ been taught is still at L0 and should not be tested until it has.
 | depaato | | Places and transport | not yet | L0 | |
 | byouin | | Places and transport | yes | L0 | |
 | toshokan | | Places and transport | not yet | L0 | |
-| bijutsukan | | Places and transport | not yet | L0 | |
+| bijutsukan | | Places and transport | yes | L0 | |
 | hakubutsukan | | Places and transport | not yet | L0 | |
 | eki | | Places and transport | yes | L0 | |
 | kuruma | | Places and transport | not yet | L0 | |
@@ -177,7 +177,6 @@ been taught is still at L0 and should not be tested until it has.
 | shoppingu | shopping | Conversational | yes | L0 | |
 | heta | bad at something | Conversational | yes | L0 | |
 | mada | still, not yet | Conversational | yes | L0 | |
-| tanjoubi | birthday | Conversational | yes | L0 | |
 | sabishii | lonely | Conversational | yes | L0 | |
 | mado | window | Conversational | yes | L0 | |
 | tori | bird | Conversational | yes | L0 | |
@@ -203,3 +202,53 @@ been taught is still at L0 and should not be tested until it has.
 | undou | exercise | Conversational | yes | L0 | |
 | jimu | gym | Conversational | yes | L0 | |
 | dezaato | dessert | Conversational | yes | L0 | |
+| hare | clear, sunny | Conversational | yes | L0 | |
+| kumori | cloudy | Conversational | yes | L0 | |
+| yuki | snow | Conversational | yes | L0 | |
+| atsui | hot | Conversational | yes | L0 | |
+| samui | cold | Conversational | yes | L0 | |
+| suzushii | cool, pleasantly so | Conversational | yes | L0 | |
+| atatakai | warm | Conversational | yes | L0 | |
+| kaze ga tsuyoi | windy; literally the wind is strong | Conversational | yes | L0 | |
+| nanji | what time | Conversational | yes | L0 | |
+| ji | o'clock; the hour counter, always attached to a number | Conversational | yes | L0 | |
+| gozen | am; it goes in front of the hour | Conversational | yes | L0 | |
+| gogo | pm; it goes in front of the hour | Conversational | yes | L0 | |
+| suiei | swimming, the sport | Conversational | yes | L0 | |
+| jouzu | good at something; the thing takes ga, not o | Conversational | yes | L0 | |
+| yoku | often | Conversational | yes | L0 | |
+| tokidoki | sometimes | Conversational | yes | L0 | |
+| tamani | once in a while, seldom | Conversational | yes | L0 | |
+| zenzen | hardly ever, almost never; needs a negative verb | Conversational | yes | L0 | |
+| mattaku | not at all, flatly; needs a negative verb | Conversational | yes | L0 | |
+| takusan | a lot, many | Conversational | yes | L0 | |
+| ippai | a lot; also full, as in onaka ippai | Conversational | yes | L0 | |
+| onaka pekopeko | starving | Conversational | yes | L0 | |
+| onaka ippai | full up | Conversational | yes | L0 | |
+| seeru | a sale | Conversational | yes | L0 | |
+| guai ga warui | feeling ill; the body, actually unwell | Conversational | yes | L0 | |
+| kibun ga warui | feeling off; the mood, or queasy rather than ill | Conversational | yes | L0 | |
+| chigaimasu | that is wrong, that is different | Conversational | yes | L0 | |
+| dakara | so, therefore; it opens a sentence | Conversational | yes | L0 | |
+| sorekara | and after that; it opens the next sentence | Conversational | yes | L0 | |
+| nemui | sleepy | Conversational | yes | L0 | |
+| tsukaremashita | got tired, from tsukareru | Conversational | yes | L0 | |
+| douryou | colleague | Conversational | yes | L0 | |
+| kouen | park | Conversational | yes | L0 | |
+| kokuritsu kouen | national park | Conversational | yes | L0 | |
+| doubutsuen | zoo | Conversational | yes | L0 | |
+| umi | sea, beach | Conversational | yes | L0 | |
+| yama | mountain | Conversational | yes | L0 | |
+| kafe | cafe | Conversational | yes | L0 | |
+| resutoran | restaurant | Conversational | yes | L0 | |
+| zou | statue, as the teacher gave it; the same romaji is also elephant | Conversational | yes | L0 | |
+| tatemono | building | Conversational | yes | L0 | |
+| tabemono | food; the mono words are all built the same way | Conversational | yes | L0 | |
+| nomimono | drink | Conversational | yes | L0 | |
+| norimono | vehicle, anything you ride | Conversational | yes | L0 | |
+| noborimasu | to climb, to go up | Conversational | yes | L0 | |
+| orimasu | to go down, to get off | Conversational | yes | L0 | |
+| ryouri | cooking, cuisine | Conversational | yes | L0 | |
+| yuumei | famous; what it is famous for takes ga | Conversational | yes | L0 | |
+| kakarimasu | to take, of time | Conversational | yes | L0 | |
+| ichinichi | a whole day | Conversational | yes | L0 | |
