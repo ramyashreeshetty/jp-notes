@@ -68,8 +68,10 @@ Six of the 69 patterns are already N4: tame ni, nakute wa naranai, nakucha,
 nakutemo ii desu, temo ii desu, nazenara ... kara desu. Class is taught for
 conversation, so N4 grammar has arrived while some N5 foundations have not.
 
-The vocabulary figure counts distinct words recorded in `brain/`: 243 in
-`vocab.md` plus the 55 verbs, less the 11 that appear in both.
+The vocabulary figure counts entries recorded in `brain/`: 243 in `vocab.md`
+plus the 55 verbs, less the 11 that appear in both. Read it as approximate.
+A few verbs are counted twice because `vocab.md` holds the masu form the class
+taught, such as orimasu, while `verbs.md` holds the dictionary form, oriru.
 
 **The て form arrived on 21 and 23 September**, the conjugation first and then
 what it does. It was the largest single gap on this page and it is now covered:
