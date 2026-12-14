@@ -18,7 +18,7 @@ The rows carrying a date have been moved by a voice diary rather than by `/test`
 | te, te, masu | chains actions in order, and then | Okite, asagohan o tabete, kaisha ni ikimasu | L0 | | 2026-09-21 |
 | te kudasai | please do | Matte kudasai | L0 | | 2026-09-21 |
 | tai desu | want to do. Drop masu from the masu form and add tai; it then behaves as an i-adjective | Nihongo o benkyou shitai desu | L0 | | 2026-10-02 |
-| node | because, so. It attaches to the plain form; a noun or na-adjective takes na in front, giving nanode. The reason comes first, where nazenara puts it second | Onaka ippai nanode takoyaki o tabemasen | L0 | | 2026-09-26 |
+| node | because, so. It attaches to the plain form; a noun or na-adjective takes na in front, written solid as nanode. The reason comes first, where nazenara puts it second | Kareshi no tanjoubi na node, Pune ni ikimasu | L0 | | 2026-09-26 |
 | no, the nominaliser | turns a verb into a noun, the same job as koto. no is the spoken one | Nihongo o kaku no wa muzukashii desu | L0 | | 2026-09-26 |
 | mae ni | before doing something: plain dictionary verb plus mae ni, or a noun plus no mae ni | Neru mae ni mizu o sukoshi nomimasu | L0 | | 2026-09-19 |
 | no ato de | after something: noun plus no ato de | Shigoto no ato de uchi ni kaerimasu | L0 | | 2026-09-19 |
@@ -62,7 +62,7 @@ The rows carrying a date have been moved by a voice diary rather than by `/test`
 | kunai | i-adjective negative | Oishikunai | L0 | | 2026-06-24 |
 | ja nai | na-adjective negative | Suki ja nai | L0 | | 2026-06-24 |
 | katta | i-adjective past | Tanoshikatta desu | L0 | | 2026-09-18 |
-| nazenara ... kara desu | because. It opens the second sentence, and a noun or na-adjective needs da in front of kara | Nazenara hito ga ippai dakara desu | L0 | | 2026-09-18 |
+| nazenara ... kara desu | because. It opens the second sentence; a noun or na-adjective needs da in front of kara, while an i-adjective or a verb attaches straight on | Nazenara purezen ga atta kara desu | L0 | | 2026-09-18 |
 | kan and me | duration, and ordinal days | Mikka kan, mikka me | L0 | | 2026-09-18 |
 | masu stem + ni ikimasu | go somewhere in order to do something; the verb drops masu and takes ni | Eiga o mi ni ikimasu | L0 | | 2026-10-07 |
 | no, as a nominaliser | turns a verb into a noun, the same job as koto | Kaku no o hajimemasu | L0 | | 2026-10-07 |
@@ -73,6 +73,6 @@ The rows carrying a date have been moved by a voice diary rather than by `/test`
 | gozen, gogo | am and pm, and they go in front of the hour rather than after it | Ima gogo kuji desu | L0 | | 2026-12-03 |
 | Frequency adverbs | itsumo, yoku, tokidoki, tamani, amari, zenzen, mattaku. They sit in front of the verb, and the last three need a negative one | Tamago wa zenzen tabemasen | L0 | | 2026-12-03 |
 | suki, jouzu and ga | what you like or are good at is the subject of the sentence, so it takes ga and never o | Suiei ga suki desu | L0 | | 2026-12-03 |
-| dakara | so, therefore. It opens a new sentence, where node and kara join two clauses inside one | Tsukaremashita. Dakara yasumimasu | L0 | | 2026-12-09 |
-| Adjective plus de | de chains two descriptions of the same thing, the way te chains verbs | Kyou wa hare de atatakai desu | L0 | | 2026-12-09 |
+| dakara | so, therefore. It opens a new sentence, where node and da kara join two clauses inside one | Sukoshi tsukaremashita. Dakara tsukaremashita | L0 | | 2026-12-09 |
+| Noun plus de, joining descriptions | a noun or na-adjective links to what follows with de. An i-adjective cannot: it uses kute | Kyou wa hare de atatakai desu | L0 | | 2026-12-09 |
 | X wa Y ga yuumei desu | famous for. What it is famous for takes ga | Kokuritsu kouen wa tora ga yuumei desu | L0 | | 2026-12-09 |
