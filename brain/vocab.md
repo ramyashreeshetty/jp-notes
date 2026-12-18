@@ -57,7 +57,7 @@ been taught is still at L0 and should not be tested until it has.
 | futsuka | | L5 Time | not yet | L0 | |
 | mikka | | L5 Time | yes | L0 | |
 | yokka | | L5 Time | not yet | L0 | |
-| itsuka | | L5 Time | yes | L0 | |
+| itsuka | the 5th of the month. Same sound as itsu ka, someday, which comes from the question word grid | L5 Time | yes | L0 | |
 | muika | | L5 Time | not yet | L0 | |
 | nanoka | | L5 Time | not yet | L0 | |
 | youka | | L5 Time | not yet | L0 | |

@@ -20,7 +20,7 @@ says otherwise. Hiragana started on 26 September, separately from class.
 | N5 verbs, practised | 18 | 55 | a sentence of my own exists |
 | N5 verbs, taught | 18 | 55 | covered in class, no sentence of my own |
 | N5 verbs, untouched | 19 | 55 | neither |
-| Grammar patterns | 75 | — | 4 at L1, 7 at L2, destination ni at L3 |
+| Grammar patterns | 81 | — | 4 at L1, 7 at L2, destination ni at L3 |
 
 ## Tested
 
