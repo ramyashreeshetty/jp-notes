@@ -252,3 +252,18 @@ been taught is still at L0 and should not be tested until it has.
 | yuumei | famous; what it is famous for takes ga | Conversational | yes | L0 | |
 | kakarimasu | to take, of time | Conversational | yes | L0 | |
 | ichinichi | a whole day | Conversational | yes | L0 | |
+| hyou | leopard | Conversational | yes | L0 | |
+| doubutsu | animal | Conversational | yes | L0 | |
+| aisu | ice cream | Conversational | yes | L0 | |
+| chikaku | near, nearby; takes no in front, as umi no chikaku | Conversational | yes | L0 | |
+| eria | area | Conversational | yes | L0 | |
+| kirei | pretty; also clean. na-adjective | Conversational | yes | L0 | |
+| issho ni | together | Conversational | yes | L0 | |
+| amai | sweet | Conversational | yes | L0 | |
+| matcha | matcha | Conversational | yes | L0 | |
+| shotengai | street market, shopping street | Conversational | yes | L0 | |
+| hayai | fast; also early | Conversational | yes | L0 | |
+| yasui | cheap | Conversational | yes | L0 | |
+| fuku | clothes | Conversational | yes | L0 | |
+| karai | spicy | Conversational | yes | L0 | |
+| yasumi | a day off, a rest | Conversational | yes | L0 | |

@@ -6,18 +6,19 @@ The 55 N5 verbs from `notes/reference/n5-verb-list.xlsx`, in three tiers.
 - **Taught** — the verb appears in a class note, but she has not built a sentence with it
 - **Untouched** — neither
 
-Counts as of 14 December 2026: 17 practised, 19 taught, 19 untouched.
-The 9 December class taught oriru, the first verb this list has gained since September.
+Counts as of 18 December 2026: 18 practised, 18 taught, 19 untouched.
+The 14 December class moved sumu across: `Watashi wa koko ni sunde imasu`, said to
+her teacher about Mumbai, is the first sentence of her own built on it.
 
 ## Practised
 
-au, benkyou suru, hajimeru, hanasu, iku, iu, kaeru, kaku, kau, kiku, kuru, miru, nomu, taberu, tomaru, yameru, yomu
+au, benkyou suru, hajimeru, hanasu, iku, iu, kaeru, kaku, kau, kiku, kuru, miru, nomu, sumu, taberu, tomaru, yameru, yomu
 
 ## Taught, no sentence of her own yet
 
 These are the cheapest wins. The grammar is already there; only the verb is new.
 
-aruku, deru, hairu, hashiru, kasu, matsu, motsu, neru, okiru, oriru, oyogu, ryouri suru, souji suru, sumu, suwaru, tatsu, toru, tsukau, yasumu
+aruku, deru, hairu, hashiru, kasu, matsu, motsu, neru, okiru, oriru, oyogu, ryouri suru, souji suru, suwaru, tatsu, toru, tsukau, yasumu
 
 ## Untouched
 

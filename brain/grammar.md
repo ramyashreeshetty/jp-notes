@@ -18,8 +18,8 @@ The rows carrying a date have been moved by a voice diary rather than by `/test`
 | te, te, masu | chains actions in order, and then | Okite, asagohan o tabete, kaisha ni ikimasu | L0 | | 2026-09-21 |
 | te kudasai | please do | Matte kudasai | L0 | | 2026-09-21 |
 | tai desu | want to do. Drop masu from the masu form and add tai; it then behaves as an i-adjective | Nihongo o benkyou shitai desu | L0 | | 2026-10-02 |
-| node | because, so. It attaches to the plain form; a noun or na-adjective takes na in front, written solid as nanode. The reason comes first, where nazenara puts it second | Kareshi no tanjoubi na node, Pune ni ikimasu | L0 | | 2026-09-26 |
-| no, the nominaliser | turns a verb into a noun, the same job as koto. no is the spoken one | Nihongo o kaku no wa muzukashii desu | L0 | | 2026-09-26 |
+| node | because, so. It attaches to the plain form; a noun or na-adjective takes na in front, written solid as nanode. The reason comes first, where nazenara puts it second | Hito ga ippai nanode hiru ni ikimasu | L0 | | 2026-09-26 |
+| no, the nominaliser | turns a verb into a noun, the same job as koto. no is the spoken one, and like koto it then needs a particle | Nihongo o kaku no wa muzukashii desu; Kaku no o hajimemasu | L0 | | 2026-09-26 |
 | mae ni | before doing something: plain dictionary verb plus mae ni, or a noun plus no mae ni | Neru mae ni mizu o sukoshi nomimasu | L0 | | 2026-09-19 |
 | no ato de | after something: noun plus no ato de | Shigoto no ato de uchi ni kaerimasu | L0 | | 2026-09-19 |
 | toki | when, at the time of. The clause in front of it stays plain | Samui toki atsui ocha o nomimasu | L0 | | 2026-09-19 |
@@ -65,8 +65,7 @@ The rows carrying a date have been moved by a voice diary rather than by `/test`
 | nazenara ... kara desu | because. It opens the second sentence; a noun or na-adjective needs da in front of kara, while an i-adjective or a verb attaches straight on | Nazenara purezen ga atta kara desu | L0 | | 2026-09-18 |
 | kan and me | duration, and ordinal days | Mikka kan, mikka me | L0 | | 2026-09-18 |
 | masu stem + ni ikimasu | go somewhere in order to do something; the verb drops masu and takes ni | Eiga o mi ni ikimasu | L0 | | 2026-10-07 |
-| no, as a nominaliser | turns a verb into a noun, the same job as koto | Kaku no o hajimemasu | L0 | | 2026-10-07 |
-| Position words | X wa Y no ue ni imasu. The no is not optional, and imasu or arimasu follows the rule for living things | Neko wa hako no naka ni imasu | L0 | | 2026-11-18 |
+| Position words | X wa Y no ue ni imasu. The no is not optional, and imasu or arimasu follows the rule for living things. chikaku, near, joins the set, and mae and ushiro also work as directions to move in | Umi no chikaku ni arimasu | L0 | | 2026-11-18 |
 | aida ni | between two things, which are joined by to | Hon wa hako to isu no aida ni arimasu | L0 | | 2026-11-18 |
 | sono mae ni, sono ato ni | before that, after that | Sono ato ni imouto ni denwa shimashita | L0 | | 2026-11-18 |
 | nanji and the hour | the hour is a number plus ji, and a point in time takes ni. Four, seven and nine are irregular: yoji, shichiji, kuji | Gozen kuji ni okimashita | L0 | | 2026-12-03 |
@@ -75,4 +74,11 @@ The rows carrying a date have been moved by a voice diary rather than by `/test`
 | suki, jouzu and ga | what you like or are good at is the subject of the sentence, so it takes ga and never o | Suiei ga suki desu | L0 | | 2026-12-03 |
 | dakara | so, therefore. It opens a new sentence, where node and da kara join two clauses inside one | Sukoshi tsukaremashita. Dakara tsukaremashita | L0 | | 2026-12-09 |
 | Noun plus de, joining descriptions | a noun or na-adjective links to what follows with de. An i-adjective cannot: it uses kute | Kyou wa hare de atatakai desu | L0 | | 2026-12-09 |
-| X wa Y ga yuumei desu | famous for. What it is famous for takes ga | Kokuritsu kouen wa tora ga yuumei desu | L0 | | 2026-12-09 |
+| X wa Y ga yuumei desu | famous for. What it is famous for takes ga, and where it is famous takes de | Munbai wa Indo de yuumei desu | L0 | | 2026-12-09 |
+| ta bakari | just did something: the plain past plus bakari. bakari behaves as a noun, so da comes before kara or desu | Safari kara kaetta bakari da kara desu | L0 | | 2026-12-14 |
+| mashou, mashou ka | let us do something, and shall I. Drop masu and add mashou; mashou ka offers, where mashou proposes | Issho ni shashin o torimashou | L0 | | 2026-12-14 |
+| donna | what kind of. It stands in front of a noun and asks for a description, where dono picks one out of a known set | Donna koohii ga suki desu ka | L0 | | 2026-12-14 |
+| nani ka, nan demo, nani mo | something, anything, nothing. nani mo needs a negative verb at the end, the same shape as doko ni mo | Nan demo suki desu | L0 | | 2026-12-14 |
+| te imasen | not yet. The negative of te imasu says the state has not come about, which is not the same as saying you will not | Nani mo mite imasen | L0 | | 2026-12-14 |
+| ni wa | for, as far as someone is concerned. It marks whose judgement the sentence is | Watashi ni wa karakunai desu | L0 | | 2026-12-14 |
+| Plain verb in front of a noun | a whole clause can describe a noun, with its verb in the plain form. Shown in class and marked as above this level, with two separate sentences used instead | Umi no chikaku ni aru eria desu | L0 | | 2026-12-14 |
