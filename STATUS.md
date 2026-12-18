@@ -86,11 +86,16 @@ sits at L0 until a diary entry or a test moves it.
 aida, with imasu and arimasu behind them. That was the last of the large items.
 
 **14 December was the first class spent entirely in conversation**: an hour
-guiding her teacher around Mumbai, on the homework set on 9 December. It brought
-mashou and mashou ka, donna, the nani ka / nan demo / nani mo set, ta bakari,
-ni wa for whose judgement it is, and te imasen for not yet. A plain verb used in
-front of a noun was shown and then set aside as above this level, with two
-separate sentences used in its place.
+guiding her teacher around Mumbai, on the homework set on 9 December. Its stated aim was
+longer sentences: joining two into one with kute and de. The teacher asked for
+that four times, on yuumei, hayai, karakunai and a first-time question, and each
+time the answer came back as two short sentences instead. The rule was recorded
+on 9 December but had no kute example anywhere until now, so the gap is in the
+record as much as in the speaking.
+
+The class also brought mashou and mashou ka, donna, the nani ka / nan demo /
+nani mo set, ta bakari, ni wa for whose judgement it is, and te imasen for not
+yet, along with a plain verb used in front of a noun.
 
 **Time telling and reasons arrived on 3 December**: nanji with the hour
 counter -ji, gozen and gogo, the irregular yoji, shichiji and kuji, the full

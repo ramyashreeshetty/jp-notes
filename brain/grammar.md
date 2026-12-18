@@ -73,7 +73,7 @@ The rows carrying a date have been moved by a voice diary rather than by `/test`
 | Frequency adverbs | itsumo, yoku, tokidoki, tamani, amari, zenzen, mattaku. They sit in front of the verb, and the last three need a negative one | Tamago wa zenzen tabemasen | L0 | | 2026-12-03 |
 | suki, jouzu and ga | what you like or are good at is the subject of the sentence, so it takes ga and never o | Suiei ga suki desu | L0 | | 2026-12-03 |
 | dakara | so, therefore. It opens a new sentence, where node and da kara join two clauses inside one | Sukoshi tsukaremashita. Dakara tsukaremashita | L0 | | 2026-12-09 |
-| Noun plus de, joining descriptions | a noun or na-adjective links to what follows with de. An i-adjective cannot: it uses kute | Kyou wa hare de atatakai desu | L0 | | 2026-12-09 |
+| kute and de, joining descriptions | one sentence instead of two. An i-adjective drops i and takes kute, and its negative kunai becomes kunakute. A noun or na-adjective takes de instead | Munbai no densha wa hayakute, hito ga ippai desu | L0 | | 2026-12-09 |
 | X wa Y ga yuumei desu | famous for. What it is famous for takes ga, and where it is famous takes de | Munbai wa Indo de yuumei desu | L0 | | 2026-12-09 |
 | ta bakari | just did something: the plain past plus bakari. bakari behaves as a noun, so da comes before kara or desu | Safari kara kaetta bakari da kara desu | L0 | | 2026-12-14 |
 | mashou, mashou ka | let us do something, and shall I. Drop masu and add mashou; mashou ka offers, where mashou proposes | Issho ni shashin o torimashou | L0 | | 2026-12-14 |
@@ -81,4 +81,4 @@ The rows carrying a date have been moved by a voice diary rather than by `/test`
 | nani ka, nan demo, nani mo | something, anything, nothing. nani mo needs a negative verb at the end, the same shape as doko ni mo | Nan demo suki desu | L0 | | 2026-12-14 |
 | te imasen | not yet. The negative of te imasu says the state has not come about, which is not the same as saying you will not | Nani mo mite imasen | L0 | | 2026-12-14 |
 | ni wa | for, as far as someone is concerned. It marks whose judgement the sentence is | Watashi ni wa karakunai desu | L0 | | 2026-12-14 |
-| Plain verb in front of a noun | a whole clause can describe a noun, with its verb in the plain form. Shown in class and marked as above this level, with two separate sentences used instead | Umi no chikaku ni aru eria desu | L0 | | 2026-12-14 |
+| Plain verb in front of a noun | a whole clause can describe a noun, with its verb in the plain form. The same thing split in two needs no new grammar, which is how it was said in class | Umi no chikaku ni aru eria desu | L0 | | 2026-12-14 |
